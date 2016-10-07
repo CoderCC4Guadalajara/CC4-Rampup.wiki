@@ -15,9 +15,32 @@ Una vez iniciada la sesión encontrarás el panel de inicio. En el puedes ver se
 -Progreso de su curso
 -Planificaciones de lecciones y recursos, etc.
 
-Imágen...
+Imágen... inicioprofesor.PNG
 
 ### Cuentas de estudiantes y progresos
+En esta sección podrás administrar todo lo relevante a los cursos. Es la sección más importante.
+
+Imágen... inicioprofesor.PNG
+
+**¡Dale click!**
+
+Cualquier nuevo grupo de estudiantes que quieras crear, significa crear una **Nueva sección**.
+
+####Creando un nuevo grupo o sección
+
+Para crear un nuevo grupo es necesario llenar los siguientes campos:
+-**Sección**: El nombre de tu grupo
+-**Tipo de inicio de sesión**: Como accederan tus alumnos al sistema, tecleando una palabra (word) , eligiendo una imágen (picture) o con su correo electrónico (email). **Consejo**: Si tienes alumnos que apenas estan aprendiendo a leer y escribir sugerimos usar la imágen (picture), además que es más divertida para los niñ@s.
+-**Grado**: Esta es una numerácion relacionada al grado escolar que cursan, sirve como mera referencia.
+-**Curso**: code.org ofrece una gran variedad de cursos.
+-**Sección**: El nombre de tu grupo
+-**Sección**: El nombre de tu grupo
+
+Imagen... nuevaseccion.png
+
+
+
+
 
 
 
