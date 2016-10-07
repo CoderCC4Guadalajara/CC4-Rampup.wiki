@@ -48,7 +48,7 @@ Dentro de la sección de "Cuentas de estudiantes y sus progresos", al dar click 
 - Mover alumnos
 
 ###Añadir Alumnos
-Con esta opción puedes llenar alumnos de uno por uno. El "Secreto" es la imagen que usará el niño como contraseña en caso de haber elegido el acceso a través de (picture).
+Con esta opción puedes llenar alumnos de uno por uno. El "Secreto" es la imagen que usará el niño como contraseña en caso de haber elegido el acceso a través de la imagen (picture).
 
 Si el alumno olvida cual es su imagen secreta, puedes venir a esta sección y hacer clic en "Mostrar Secreto" y en dado caso reiniciarlo..
 
