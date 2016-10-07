@@ -11,10 +11,10 @@ Entra a la página de [studio.code.org](https://studio.code.org/) y crea tu cuen
 
 ## Página de inicio del maestro
 Una vez iniciada la sesión encontrarás el panel de inicio. En el puedes ver secciones como:
-1. Make my changes
-1. Cuentas de estudiantes y progresos
-2. Progreso de su curso
-3. Planificaciones de lecciones y recursos, etc.
+- Make my changes
+- Cuentas de estudiantes y progresos
+- Progreso de su curso
+- Planificaciones de lecciones y recursos, etc.
 
 Imágen... inicioprofesor.PNG
 
