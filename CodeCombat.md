@@ -8,7 +8,7 @@ La siguiente es una guía para administrar alumnos usando una cuenta de profesor
 
 1. Ve a la pagina de [CodeCombat](https://codecombat.com/)
 2. Da clic en la opción "Soy un profesor"
-![](add link to soyProfesor.png)
+![](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeCombat_Images/soyProfesor.PNG)
 3. Si ya tienes cuenta da clic en "Entrar" en el recuadro azul que se muestra a continuación, sino ve al paso 4
 ![](add link to profe_entrar.png)
 4. Sino tienes una cuenta creada llena el formulario que aparece en la pagina para crear una cuenta
