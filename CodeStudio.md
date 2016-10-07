@@ -29,6 +29,9 @@ Cualquier nuevo grupo de estudiantes que quieras crear, significa crear una **Nu
 ####Creando un nuevo grupo o sección
 
 Para crear un nuevo grupo es necesario llenar los siguientes campos:
+
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/nuevaseccion.PNG "Logo Title Text 1")
+
  - **Sección**: El nombre de tu grupo
  - **Tipo de inicio de sesión**: Aquí defines cómo accederán tus alumnos al curso, sí tecleando una palabra (word) , eligiendo una imagen (picture) o con su correo electrónico (email). **Consejo**: Si tienes alumnos que apenas están aprendiendo a leer y escribir sugerimos usar la imágen (picture), además que es más divertida para los niñ@s.
  - **Grado**: Esta es una numeración relacionada al grado escolar que cursan, sirve como mera referencia.
@@ -37,8 +40,6 @@ Para crear un nuevo grupo es necesario llenar los siguientes campos:
  - **Alumnos**: Número de alumnos en tu grupo
  - **Código de Sección**: Este código es muy importante ya que formará parte de la dirección URL que usaran para entrar directamente
 https://studio.code.org/sections/CODIGO/
-
-Imagen... nuevaseccion.png
 
 ##Añadiendo Alumnos
 Dentro de la sección de "Cuentas de estudiantes y sus progresos", al dar click en el nombre de tu grupo podrás acceder a varias funciones dentro del grupo, como:
