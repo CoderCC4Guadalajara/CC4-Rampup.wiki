@@ -63,7 +63,7 @@ Para agilizar el registro, puedes usar esta opción, poniendo la lista de nombre
 Esta función te permite mover los alumnos a otro curso existente.
 
 ##¿Cómo van mis alumnos?
-Para revisar el progreso general de los alumnos al entrar al grupo o sección, en la pestaña de "Progreso" podrás ver una imagen como esta, donde se muestra en que etapa va cada alumno. 
+Para revisar el progreso general de los alumnos al entrar al grupo o sección, en la pestaña de "Progreso" podrás ver una gráfica, donde se muestra en que etapa va cada alumno. 
 
 ![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/progreso.PNG "Logo Title Text 1")
 
