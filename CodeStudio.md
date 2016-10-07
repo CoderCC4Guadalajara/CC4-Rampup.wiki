@@ -91,7 +91,7 @@ Enlista los nombres de los alumnos y da clic en "Print Certificates". Te abrirá
 ![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/nombrescertificaresPNG.PNG "Logo Title Text 1")
 
 
-
+##Ahora ya cuentas con las herramientas básicas para crear y administrar tus grupos. Para más información visita: https://studio.code.org/
 
 
 
