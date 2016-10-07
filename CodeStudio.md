@@ -20,7 +20,7 @@ Una vez iniciada la sesión encontrarás el panel de inicio. En el puedes ver se
 ### Cuentas de estudiantes y progresos
 En esta sección podrás administrar todo lo relevante a los cursos. Es la sección más importante.
 
-Imágen... inicioprofesor.PNG
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/seccioninicio.PNG "Logo Title Text 1")
 
 **¡Vamos dándole click!**
 
@@ -51,12 +51,12 @@ Con esta opción puedes llenar alumnos de uno por uno. El "Secreto" es la imagen
 
 Si el alumno olvida cual es su imagen secreta, puedes venir a esta sección y hacer clic en "Mostrar Secreto" y en dado caso reiniciarlo..
 
-mostrarsecreto.png
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/mostrarsecreto.PNG "Logo Title Text 1")
 
 ###Añadir varios alumnos
 Para agilizar el registro, puedes usar esta opción, poniendo la lista de nombres. Una vez guardada la lista, ya solo te faltará agregar "Edad" y "Sexo".
 
-variosalumnos.png
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/variosalumnos.PNG "Logo Title Text 1")
 
 ###Mover los alumnos
 Esta función te permite mover los alumnos a otro curso existente.
@@ -64,14 +64,14 @@ Esta función te permite mover los alumnos a otro curso existente.
 ##¿Cómo van mis alumnos?
 Para revisar el progreso general de los alumnos al entrar al grupo o sección, en la pestaña de "Progreso" podrás ver una imagen como esta, donde se muestra en que etapa va cada alumno. 
 
-progreso.png
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/progreso.PNG "Logo Title Text 1")
 
 En la barra de progreso puedes dar clic en las diferentes etapas para ver el avance del alumno en cada una de ellas.
 
 ##¡Es hora de premiar a los alumnos!
 Cuando hayan terminado su curso puedes ir a la opción de "Print Certificates" y otorgarles un reconocimiento.
 
-certificates.png
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/certificates.PNG "Logo Title Text 1")
 
 Enlista los nombres de los alumnos y da clic en "Print Certificates". Te abrirá la opción normal de impresión desde el explorador *web*.
 
