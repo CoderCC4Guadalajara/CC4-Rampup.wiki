@@ -15,7 +15,7 @@ Una vez iniciada la sesión encontrarás el panel de inicio. En el puedes ver se
 - Progreso de su curso
 - Planificaciones de lecciones y recursos, etc.
 
-![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/1529153302951ef5aa155b379625547f06763254/inicioprofesor.PNG "Logo Title Text 1")
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/inicioprofesor.PNG "Logo Title Text 1")
 
 ### Cuentas de estudiantes y progresos
 En esta sección podrás administrar todo lo relevante a los cursos. Es la sección más importante.
