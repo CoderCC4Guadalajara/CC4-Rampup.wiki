@@ -24,7 +24,8 @@ En esta sección podrás administrar todo lo relevante a los cursos. Es la secci
 
 **¡Vamos dándole click!**
 
-Cualquier nuevo grupo de estudiantes que quieras crear, significa crear una **Nueva sección**. ![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/nuevaseccionb.PNG "Logo Title Text 1")
+Cualquier nuevo grupo de estudiantes que quieras crear, significa crear una **Nueva sección**. 
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/nuevaseccionb.PNG "Logo Title Text 1")
 
 ####Creando un nuevo grupo o sección
 
