@@ -36,9 +36,23 @@ Para crear un nuevo grupo es necesario llenar los siguientes campos:
  - **Etapa Extra**: Al elegir "Sí" habilitas la opción de mostrar actividades extras a los alumnos al terminar los cursos.
  - **Alumnos**: Número de alumnos en tu grupo
  - **Código de Sección**: Este código es muy importante ya que formará parte de la dirección URL que usaran para entrar directamente
-https://studio.code.org/sections/**CODIGO**/
+https://studio.code.org/sections/CODIGO/
 
 Imagen... nuevaseccion.png
+
+##Añadiendo Alumnos
+Dentro de la sección de "Cuentas de estudiantes y sus progresos", al dar click en el nombre de tu grupo podrás acceder a varias funciones dentro del grupo, como:
+- Añadir alumnos
+- Añadir varios alumnos
+- Mover alumnos
+
+###Añadir Alumnos
+Con esta opción puedes llenar alumnos de uno por uno. El "Secreto" es la imagen que usará el niño como contraseña en caso de haber elegido el acceso a través de (picture).
+
+Si el niño olvida cual es su imagen secreta, puedes venir a esta sección y hacer clic en "Mostrar Secreto" y en dado caso reiniciarlo.
+
+mostrarsecreto.png
+
 
 
 
