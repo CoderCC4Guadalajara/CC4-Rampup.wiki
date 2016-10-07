@@ -76,10 +76,7 @@ Cuando hayan terminado su curso puedes ir a la opción de "Print Certificates" y
 
 Enlista los nombres de los alumnos y da clic en "Print Certificates". Te abrirá la opción normal de impresión desde el explorador *web*.
 
-![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/nombrescertificates.PNG "Logo Title Text 1")
-
-
-
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/CodeStudio_Images/nombrescertificaresPNG.PNG "Logo Title Text 1")
 
 
 
