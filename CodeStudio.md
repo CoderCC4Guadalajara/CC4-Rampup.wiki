@@ -64,7 +64,7 @@ Para agilizar el registro, puedes usar esta opción, poniendo la lista de nombre
 Esta función te permite mover los alumnos a otro curso existente.
 
 ##Inicio de sesión como alumno
-Recuerda que para que tus alumnos ingresen a su curso es necesario que usen el URL correcto con su código
+Recuerda que para que tus alumnos ingresen a su curso es necesario que usen el URL correcto con su código.
 
 https://studio.code.org/sections/CODIGO/
 
