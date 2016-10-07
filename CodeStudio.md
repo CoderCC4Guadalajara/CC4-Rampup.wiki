@@ -11,7 +11,6 @@ Entra a la página de [studio.code.org](https://studio.code.org/) y crea tu cuen
 
 ## Página de inicio del maestro
 Una vez iniciada la sesión encontrarás el panel de inicio. En el puedes ver secciones como:
-- Make my changes
 - Cuentas de estudiantes y progresos
 - Progreso de su curso
 - Planificaciones de lecciones y recursos, etc.
@@ -30,12 +29,12 @@ Cualquier nuevo grupo de estudiantes que quieras crear, significa crear una **Nu
 ####Creando un nuevo grupo o sección
 
 Para crear un nuevo grupo es necesario llenar los siguientes campos:
-1. **Sección**: El nombre de tu grupo
-2. **Tipo de inicio de sesión**: Como accederan tus alumnos al sistema, tecleando una palabra (word) , eligiendo una imágen (picture) o con su correo electrónico (email). **Consejo**: Si tienes alumnos que apenas estan aprendiendo a leer y escribir sugerimos usar la imágen (picture), además que es más divertida para los niñ@s.
-3. **Grado**: Esta es una numerácion relacionada al grado escolar que cursan, sirve como mera referencia.
-4. **Curso**: code.org ofrece una gran variedad de cursos.
-5. **Sección**: El nombre de tu grupo
-6. **Sección**: El nombre de tu grupo
+ - **Sección**: El nombre de tu grupo
+ - **Tipo de inicio de sesión**: Como accederan tus alumnos al sistema, tecleando una palabra (word) , eligiendo una imágen (picture) o con su correo electrónico (email). **Consejo**: Si tienes alumnos que apenas estan aprendiendo a leer y escribir sugerimos usar la imágen (picture), además que es más divertida para los niñ@s.
+ - **Grado**: Esta es una numerácion relacionada al grado escolar que cursan, sirve como mera referencia.
+ - **Curso**: code.org ofrece una gran variedad de cursos.
+ - **Sección**: El nombre de tu grupo
+ - **Sección**: El nombre de tu grupo
 
 Imagen... nuevaseccion.png
 
