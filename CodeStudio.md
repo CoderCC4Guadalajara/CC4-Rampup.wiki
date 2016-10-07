@@ -72,7 +72,7 @@ Ejemplo: https://studio.code.org/sections/JSHHVR/
 
 Cuando ellos ingresen, deben hacer clic en su nombre, después ingresar o seleccionar su imagen o contraseña y hacer clic en Iniciar Sesión.
 
-![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/variosalumnos.PNG "Logo Title Text 1")
+![alt text](https://github.com/CoderCC4Guadalajara/CC4-Rampup/blob/master/CodeStudio_Images/inicioalumno.PNG "Logo Title Text 1")
 
 ##¿Cómo van mis alumnos?
 Para revisar el progreso general de los alumnos al entrar al grupo o sección, en la pestaña de "Progreso", podrás ver una gráfica, donde se muestra en que etapa va cada alumno. 
