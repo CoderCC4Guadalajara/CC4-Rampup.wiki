@@ -49,9 +49,34 @@ Dentro de la sección de "Cuentas de estudiantes y sus progresos", al dar click 
 ###Añadir Alumnos
 Con esta opción puedes llenar alumnos de uno por uno. El "Secreto" es la imagen que usará el niño como contraseña en caso de haber elegido el acceso a través de (picture).
 
-Si el niño olvida cual es su imagen secreta, puedes venir a esta sección y hacer clic en "Mostrar Secreto" y en dado caso reiniciarlo.
+Si el alumno olvida cual es su imagen secreta, puedes venir a esta sección y hacer clic en "Mostrar Secreto" y en dado caso reiniciarlo..
 
 mostrarsecreto.png
+
+###Añadir varios alumnos
+Para agilizar el registro, puedes usar esta opción, poniendo la lista de nombres. Una vez guardada la lista, ya solo te faltará agregar "Edad" y "Sexo".
+
+variosalumnos.png
+
+###Mover los alumnos
+Esta función te permite mover los alumnos a otro curso existente.
+
+##¿Cómo van mis alumnos?
+Para revisar el progreso general de los alumnos al entrar al grupo o sección, en la pestaña de "Progreso" podrás ver una imagen como esta, donde se muestra en que etapa va cada alumno. 
+
+progreso.png
+
+En la barra de progreso puedes dar clic en las diferentes etapas para ver el avance del alumno en cada una de ellas.
+
+##¡Es hora de premiar a los alumnos!
+Cuando hayan terminado su curso puedes ir a la opción de "Print Certificates" y otorgarles un reconocimiento.
+
+certificates.png
+
+Enlista los nombres de los alumnos y da clic en "Print Certificates". Te abrirá la opción normal de impresión desde el explorador *web*.
+
+
+
 
 
 
