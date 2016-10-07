@@ -21,3 +21,36 @@ La siguiente es una guía para administrar alumnos usando una cuenta de profesor
 3. Llena el formulario "Crear Nueva Clase", recuerda tomar en cuenta el rango de edad y experiencia de los alumnos
 4. Una vez que el formulario esta completo da clic en "Crear Grupo"
 
+## Agregar estudiantes
+[CodeCombat](https://codecombat.com/) nos ofrece diferentes maneras de dar de alta estudiantes en nuestras diferentes clases, en este manual vamos a revisar las dos formas mas sencillas de unirse a una clase. 
+
+### Unirse a la clase con la URL
+Puedes unirte a una clase usando la URL que ofrece [CodeCombat](https://codecombat.com/) al seleccionar ver clase, sigue los siguientes pasos para agregar usuarios de esta forma. 
+
+1. Inicia sesión como profesor y selecciona "Mis Clases"
+2. Veras listadas todas tus clases, da click en la opcion "Ver Clase" del grupo que quieras administrar
+![](add link to ver_clase.png)
+3. Una vez que estas administrando el grupo veras el botón "Copia la URL de la Clase"
+![](add link to copia_url.png)
+4. Manda la URL por correo o escribela directo en tu navegador
+5. Al escribir la URL en tu navegador veras una pantalla como la siguiente
+![](add link to entrar_clase_url.png)
+6. Llena el formulario para crear tu cuenta, nota que el correo es un campo opcional
+7. Da clic en el botón "Crear Account"
+8. Selecciona tu heroe
+9. Inicia a Jugar. . . :)
+
+### Agregar estudiantes manualmente
+
+1. Inicia sesión como profesor y selecciona "Mis Clases"
+2. Veras listadas todas tus clases, da clic en la opción "Ver Clase" del grupo que quieras administrar
+![](add link to ver_clase.png)
+3. Da clic en el botón "Agregar Estudiantes Manualmente", para usar esta opción los alumnos deben de tener correo electrónico.
+4. Agregar lista de correos electronicos, un correo por linea
+![](add link to agregar_estudiantes_correo.png)
+5. Mandar invitaciones
+6. Entrar al correo electrónico y revisar el correo electrónico recibido por parte de CodeCombat, como el que sigue
+![](add link to email_codecombat.png)
+7. Da click en el botón "Join your classmates in CoderDojo.cc4"
+8. A partir de este punto el flujo es el mismo que en la sección anterior, sigue el flujo desde el punto 6 hasta terminar.
+
