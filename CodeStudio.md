@@ -30,7 +30,7 @@ Cualquier nuevo grupo de estudiantes que quieras crear, significa crear una **Nu
 
 Para crear un nuevo grupo es necesario llenar los siguientes campos:
  - **Sección**: El nombre de tu grupo
- - **Tipo de inicio de sesión**: Como accederan tus alumnos al sistema, tecleando una palabra (word) , eligiendo una imágen (picture) o con su correo electrónico (email). **Consejo**: Si tienes alumnos que apenas estan aprendiendo a leer y escribir sugerimos usar la imágen (picture), además que es más divertida para los niñ@s.
+ - **Tipo de inicio de sesión**: Aquí defines cómo accederán tus alumnos al curso, sí tecleando una palabra (word) , eligiendo una imágen (picture) o con su correo electrónico (email). **Consejo**: Si tienes alumnos que apenas estan aprendiendo a leer y escribir sugerimos usar la imágen (picture), además que es más divertida para los niñ@s.
  - **Grado**: Esta es una numerácion relacionada al grado escolar que cursan, sirve como mera referencia.
  - **Curso**: code.org ofrece una gran variedad de cursos.
  - **Sección**: El nombre de tu grupo
